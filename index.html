@@ -349,7 +349,7 @@ if(!ready())return;
 
 if(s.selected.length===2){
 s.selected.forEach(n=>{
-s.data[n].pt+=s.bands[n]?10:1;
+s.data[n].pt+=s.bands[n]?20:10;
 });
 }else{
 const n=s.selected[0];
@@ -406,10 +406,10 @@ box.innerHTML=
 s.selected.map(n=>{
 
 const b=s.bands[n];
-const pt=b===null?"—pt":(b?10:1)+"pt";
+const pt=b===null?"—pt":(b?20:10)+"pt";
 
 if(b!==null){
-total+=b?10:1;
+total+=b?20:10;
 }
 
 return `<div class="compound"><div class="compound-top"><span style="color:${COLORS[n]}">${n}</span><span>${pt}</span></div><div class="compound-buttons"><button data-band="${n}" data-value="false" class="${b===false?"active":""}">なし</button><button data-band="${n}" data-value="true" class="${b===true?"active":""}">あり</button></div></div>`;
